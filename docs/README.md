@@ -1,4 +1,1 @@
-# Docs
-
-The documentation needs to run with [kafka-site](https://github.com/apache/kafka-site).
-Please check the README in the kafka-site repository to preview documentation locally.
+Kafka-Boost is a performance-optimized library designed to maximize the throughput and efficiency of Apache Kafka clients. Developed by Hanyang University SPLAB, it focuses on reducing overhead in distributed streaming environments.
